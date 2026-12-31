@@ -265,7 +265,7 @@
         <!-- Category Filter Pills -->
         <nav aria-label="Filter Kategori" class="flex items-center justify-center gap-2 sm:gap-3 mb-8 overflow-x-auto no-scrollbar py-1">
             <button type="button" data-filter="all" class="filter-btn glass-pill active px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium text-slate-200 whitespace-nowrap cursor-pointer">
-                Semua (7)
+                Semua (8)
             </button>
             <button type="button" data-filter="Editing" class="filter-btn glass-pill px-5 py-2.5 rounded-full text-xs sm:text-sm font-medium text-slate-300 whitespace-nowrap cursor-pointer">
                 Editing
@@ -604,6 +604,79 @@
                     }
                 ]
             }
+            {
+                id: "netflix",
+                name: "Netflix",
+                subtitle: "Streaming Film & Series HD/4K",
+                category: "Streaming",
+                startPrice: "7.000",
+                optionLabel: "2 Plan",
+                localImage: "netflix.jpg",
+                initials: "NF",
+                fallbackBg: "140606",
+                fallbackText: "e50914",
+                theme: {
+                    glow: "rgba(229, 9, 20, 0.30)",
+                    borderHover: "rgba(248, 113, 113, 0.58)",
+                    accentHex: "#e50914",
+                    badgeClass: "bg-red-500/15 text-red-200 border-red-400/35",
+                    priceClass: "text-red-300",
+                    btnStyle: "background: linear-gradient(135deg, rgba(229, 9, 20, 0.94), rgba(153, 27, 27, 0.96)); color: #ffffff; box-shadow: 0 8px 20px rgba(229, 9, 20, 0.28);",
+                    iconBg: "bg-[#140606]"
+                },
+                subFolders: [
+                    {
+                        id: "1u",
+                        name: "Plan 1U (1 User)",
+                        desc: "Khusus 1 profil 1 user",
+                        tag: "Hemat",
+                        packages: [
+                            {
+                                name: "Netflix 1U • 3 Hari",
+                                price: "7.000",
+                                desc: "Netflix Premium 1 User • Durasi 3 Hari • shariu",
+                                tag: "Hemat"
+                            },
+                            {
+                                name: "Netflix 1U • 7 Hari",
+                                price: "10.500",
+                                desc: "Netflix Premium 1 User • Durasi 7 Hari • shariu",
+                                tag: "Hemat"
+                            },
+                            {
+                                name: "Netflix 1U • 1 Bulan",
+                                price: "27.500",
+                                desc: "Netflix Premium 1 User • Durasi 28 Hari • sharing",
+                                tag: "Best Seller"
+                            }
+                        ]
+                    },
+                    {
+                        id: "2u",
+                        name: "Plan 2U (2 User)",
+                        desc: "Bisa untuk 1 profil 2 user ",
+                        tag: "Sharing",
+                        packages: [
+                            {
+                                name: "Netflix 2U • 3 Hari",
+                                price: "5.800",
+                                desc: "Netflix Premium 2 User • Durasi 3 Hari • shariu",
+                                tag: "Hemat"
+                            },
+                            {
+                                name: "Netflix 2U • 7 Hari",
+                                price: "8.500",
+                                desc: "Netflix Premium 2 User • Durasi 7 Hari • sharing",
+                                tag: "Hemat"
+                            },
+                            {
+                                name: "Netflix 2U • 1 Bulan",
+                                price: "18.500",
+                                desc: "Netflix Premium 2 User • Durasi 28 Hari • sharing",
+                                tag: "Populer"
+                            }
+                        ]
+                    }
         ];
 
         function getWhatsAppUrl(productName, productPrice) {
